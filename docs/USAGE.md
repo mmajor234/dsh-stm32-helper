@@ -492,7 +492,7 @@ PC13 配成输出标签 LED，生成 MDK 工程到 DSHCode\demo
 ### 插件
 
 ```sh
-git clone https://github.com/awa-cat/dsh-stm32-helper.git
+git clone https://github.com/mmajor234/dsh-stm32-helper.git
 cd dsh-stm32-helper
 bash scripts/build.sh          # 建依赖链接（无需编译，本插件是纯 ESM JS）；Windows 用 Git Bash
 ```

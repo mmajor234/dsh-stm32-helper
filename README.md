@@ -54,7 +54,7 @@
 
 ```sh
 # 1) 克隆并建依赖链接（让 lib/ 里的 import '@deepseek-ai/dsh-tools' 能解析）
-git clone https://github.com/awa-cat/dsh-stm32-helper.git
+git clone https://github.com/mmajor234/dsh-stm32-helper.git
 cd dsh-stm32-helper
 bash scripts/build.sh          # Windows 用 Git Bash；macOS / Linux 直接跑
 
@@ -92,19 +92,19 @@ cd ~/.dsh/profiles/web && pnpm install     # Windows 同样在 %USERPROFILE%\.ds
 
 ```text
 帮我安装 dsh-stm32 插件（STM32CubeMX 无头配置与工程生成），步骤：
-1. git clone https://github.com/awa-cat/dsh-stm32-helper.git 到任意目录，cd 进去执行 bash scripts/build.sh
+1. git clone https://github.com/mmajor234/dsh-stm32-helper.git 到任意目录，cd 进去执行 bash scripts/build.sh
 2. 把 "@dsh-external/dsh-stm32": "link:<该目录的绝对路径>" 加进 ~/.dsh/profiles/web/package.json 的 dependencies
 3. 把 "@dsh-external/dsh-stm32" 加进同一文件 dsh.profile.bundles 数组
 4. 在 ~/.dsh/profiles/web 下执行 pnpm install
 5. 重启 dsh web，然后提醒我在输入框打 /stm32 on 打开总开关
-遇到报错先看 https://github.com/awa-cat/dsh-stm32-helper 的 README 常见问题。
+遇到报错先看 https://github.com/mmajor234/dsh-stm32-helper 的 README 常见问题。
 ```
 
 <details>
 <summary><b>方式三：从 Release 的 tgz 装</b></summary>
 
 ```sh
-dsh plugin --profile web add https://github.com/awa-cat/dsh-stm32-helper/releases/download/v0.0.2/dsh-external-dsh-stm32-0.0.2.tgz
+dsh plugin --profile web add https://github.com/mmajor234/dsh-stm32-helper/releases/download/v0.0.2/dsh-external-dsh-stm32-0.0.2.tgz
 ```
 
 tgz 里**同时包含 `skills/`**（6 本技能），装完后它们在 `<profile>/node_modules/@dsh-external/dsh-stm32/skills/`，拷到技能根即可用：
